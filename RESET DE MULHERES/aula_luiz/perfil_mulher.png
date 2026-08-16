@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RESET PARA MULHERES</title>
+</head>
+<body style="background-color: rgb(250, 255, 252);">
+
+  <!-- Substitua o nome do arquivo abaixo pela nova imagem -->
+  <img src="nova_imagem.jpg" alt="Logo" width="200">
+
+  <form action="#" method="get">
+    <h1>Login</h1>
+    <input type="text" id="usuario" name="usuario"><br>
+
+    <h1>Senha</h1>
+    <input type="password" id="senha" name="senha"><br>
+
+    <input type="submit" id="sub" name="radio" value="Entrar">
+  </form>
+
+</body>
+</html>
